@@ -22,6 +22,7 @@ require("lazy").setup({
     require 'plugins.cord',
     require 'plugins.indent-blankline',
     require 'plugins.markview',
+    require 'plugins.copilot',
 })
 
 -- pls work now
